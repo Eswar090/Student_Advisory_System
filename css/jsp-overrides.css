@@ -1,0 +1,212 @@
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+}
+
+html.dark body {
+  background: linear-gradient(180deg, rgb(2 6 23) 0%, rgb(15 23 42) 50%, rgb(2 6 23) 100%) !important;
+  color: rgb(226 232 240) !important;
+}
+
+html.dark .admin-shell {
+  background: rgb(2 6 23) !important;
+  color: rgb(226 232 240) !important;
+}
+
+html.dark .admin-shell #adminSidebar {
+  background: rgba(2, 6, 23, 0.96) !important;
+  border-color: rgb(30 41 59) !important;
+  color: rgb(226 232 240) !important;
+}
+
+html.dark .admin-shell #adminSidebar .border-b,
+html.dark .admin-shell header.border-b {
+  border-color: rgb(30 41 59) !important;
+}
+
+html.dark .admin-shell #adminSidebar a {
+  color: rgb(203 213 225) !important;
+}
+
+html.dark .admin-shell #adminSidebar a:hover {
+  background-color: rgb(30 41 59) !important;
+  color: rgb(241 245 249) !important;
+}
+
+html.dark .admin-shell #adminSidebar a.bg-cyan-50,
+html.dark .admin-shell #adminSidebar a[class*="bg-cyan-50"] {
+  background-color: rgba(34, 211, 238, 0.14) !important;
+  border-color: rgba(103, 232, 249, 0.28) !important;
+  color: rgb(103 232 249) !important;
+}
+
+html.dark .admin-shell header {
+  background: rgba(2, 6, 23, 0.88) !important;
+  color: rgb(226 232 240) !important;
+}
+
+html.dark .admin-shell main {
+  color: rgb(226 232 240) !important;
+}
+
+html.dark .admin-shell .bg-white,
+html.dark .admin-shell [class*="bg-white"] {
+  background-color: rgb(15 23 42) !important;
+}
+
+html.dark .admin-shell .rounded-xl.border,
+html.dark .admin-shell .rounded-2xl.border,
+html.dark .admin-shell table,
+html.dark .admin-shell thead,
+html.dark .admin-shell tbody,
+html.dark .admin-shell tr,
+html.dark .admin-shell th,
+html.dark .admin-shell td {
+  border-color: rgb(51 65 85) !important;
+}
+
+html.dark .admin-shell h1,
+html.dark .admin-shell h2,
+html.dark .admin-shell h3,
+html.dark .admin-shell h4,
+html.dark .admin-shell th,
+html.dark .admin-shell td,
+html.dark .admin-shell label,
+html.dark .admin-shell p:not([class*="text-"]),
+html.dark .admin-shell span:not([class*="text-"]) {
+  color: rgb(226 232 240) !important;
+}
+
+html.dark .admin-shell table thead tr {
+  background-color: rgba(30, 41, 59, 0.72) !important;
+}
+
+html.dark .admin-shell table tbody tr {
+  background-color: transparent !important;
+}
+
+html.dark .admin-shell table tbody tr:hover {
+  background-color: rgba(30, 41, 59, 0.45) !important;
+}
+
+html.dark .admin-shell button:not([class*="bg-cyan"]):not([class*="bg-emerald"]):not([class*="bg-red"]):not([class*="bg-orange"]):not([class*="bg-indigo"]):not([class*="bg-blue"]) {
+  color: rgb(226 232 240) !important;
+}
+
+html.dark .admin-shell svg {
+  color: currentColor;
+}
+
+html.dark [class*="bg-white"],
+html.dark [class*="bg-slate-50"],
+html.dark [class*="bg-slate-100"] {
+  background-color: rgb(15 23 42) !important;
+}
+
+html.dark [class*="border-slate-200"],
+html.dark [class*="border-slate-300"],
+html.dark [class*="border-white/60"] {
+  border-color: rgb(51 65 85) !important;
+}
+
+html.dark [class*="text-slate-900"],
+html.dark [class*="text-slate-800"],
+html.dark [class*="text-gray-900"] {
+  color: rgb(241 245 249) !important;
+}
+
+html.dark [class*="text-slate-700"],
+html.dark [class*="text-slate-600"],
+html.dark [class*="text-slate-500"],
+html.dark [class*="text-slate-400"],
+html.dark [class*="text-gray-700"],
+html.dark [class*="text-gray-600"] {
+  color: rgb(148 163 184) !important;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: rgba(15, 23, 42, 0.92) !important;
+  border-color: rgb(71 85 105) !important;
+  color: rgb(226 232 240) !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: rgb(148 163 184) !important;
+}
+
+html.dark .dropdown-panel {
+  background-color: rgba(15, 23, 42, 0.96) !important;
+  border-color: rgb(51 65 85) !important;
+}
+
+html.dark .hover\:bg-slate-100:hover,
+html.dark [class*="hover:bg-slate-100"]:hover {
+  background-color: rgb(30 41 59) !important;
+}
+
+.dropdown-panel.hidden,
+.modal.hidden {
+  display: none;
+}
+
+.admin-shell {
+  min-height: 100vh;
+  background: rgb(248 250 252);
+  color: rgb(15 23 42);
+}
+
+.switch-track {
+  width: 36px;
+  height: 22px;
+  border-radius: 9999px;
+  background: rgb(203 213 225);
+  position: relative;
+  transition: background-color .2s ease;
+}
+
+.switch-track::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: white;
+  transition: transform .2s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.switch-track[data-checked="true"] {
+  background: rgb(15 23 42);
+}
+
+.switch-track[data-checked="true"]::after {
+  transform: translateX(14px);
+}
+
+.table-scroll {
+  max-height: 65vh;
+  overflow: auto;
+}
+
+.chat-scroll {
+  height: 60vh;
+  overflow: auto;
+}
+
+.admin-drawer-open #adminSidebar {
+  transform: translateX(0);
+}
+
+@media (min-width: 1024px) {
+  #adminSidebar {
+    transform: translateX(0) !important;
+  }
+}
